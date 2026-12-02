@@ -6,9 +6,9 @@ Security fixes target the current `main` branch and the latest release. Older re
 
 ## Report a vulnerability privately
 
-Email [davisogega8@gmail.com](mailto:davisogega8@gmail.com) with the subject `Interview Agent security report`. Do not open a public issue or pull request containing vulnerability details.
+Use [GitHub's private vulnerability reporting form](https://github.com/davytheprogrammer/interview-agent/security/advisories/new). Private vulnerability reporting is enabled for this repository.
 
-If the repository offers a **Report a vulnerability** button on its [Security Advisories page](https://github.com/davytheprogrammer/interview-agent/security/advisories), you can use that private channel instead. It is available only when GitHub private vulnerability reporting is enabled.
+Alternatively, email [davisogega8@gmail.com](mailto:davisogega8@gmail.com) with the subject `Interview Agent security report`. Do not open a public issue or pull request containing vulnerability details.
 
 Include:
 
