@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Report a security vulnerability privately
+    url: https://github.com/davytheprogrammer/interview-agent/blob/main/SECURITY.md
+    about: Read the security policy and use its private reporting channel. Do not disclose vulnerabilities in public issues.
+  - name: Contributing guidelines
+    url: https://github.com/davytheprogrammer/interview-agent/blob/main/CONTRIBUTING.md
+    about: Read setup instructions, check requirements, and pull request guidance.

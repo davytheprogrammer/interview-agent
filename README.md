@@ -54,12 +54,10 @@ Download the latest binaries from the [**GitHub Releases**](https://github.com/d
 ## 🛠️ Building from Source
 
 ### Prerequisites
-- **Node.js** (v18+)
-- **Rust toolchain** (1.75+ or newer: `rustup default stable`)
-- **Python** (3.10–3.14) with:
-  ```bash
-  pip install soundcard numpy websockets cffi
-  ```
+- **Node.js** (22.12 or newer)
+- **Rust toolchain** (current stable with edition 2024 support: `rustup default stable`)
+- **Tauri platform dependencies:** follow the [Tauri prerequisites](https://v2.tauri.app/start/prerequisites/).
+- **Python runtime and audio dependencies:** follow the platform-specific [development setup](CONTRIBUTING.md#development-setup).
 
 ### Development
 1. Clone the repository:
@@ -69,7 +67,7 @@ Download the latest binaries from the [**GitHub Releases**](https://github.com/d
    ```
 2. Install npm dependencies:
    ```bash
-   npm install
+   npm ci
    ```
 3. Run the development build:
    ```bash
@@ -119,5 +117,12 @@ The output installer will be located in `src-tauri/target/release/bundle/nsis/`.
 
 ---
 
+## Contributing and community
+
+Read the [contributing guidelines](CONTRIBUTING.md) for current development prerequisites, checks, and pull request expectations. Follow the [code of conduct](CODE_OF_CONDUCT.md) in project spaces.
+
+Use the [issue forms](https://github.com/davytheprogrammer/interview-agent/issues/new/choose) for bugs and feature requests. Report vulnerabilities privately using the [security policy](SECURITY.md).
+
 ## 📄 License
-This project is licensed under the MIT License. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for bundled components.
+
+This project is licensed under the [MIT License](LICENSE). See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for bundled components and their separate licenses.

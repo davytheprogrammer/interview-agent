@@ -1,0 +1,40 @@
+name: Feature request
+description: Propose a focused improvement to Live Companion.
+title: "[Feature]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Describe the problem before proposing an implementation. Search existing issues and keep one proposal per issue.
+        Use synthetic examples; do not include credentials or private conversation content.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem should this solve?
+      description: Explain who is affected, when it happens, and the current workaround.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+      description: Describe the user-visible result and how someone could verify it works.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Include existing features, simpler approaches, or reasons the current workaround is insufficient.
+  - type: textarea
+    id: scope
+    attributes:
+      label: Platforms and constraints
+      description: Note affected operating systems or modes, and any provider, audio, privacy, accessibility, or performance requirements.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing issues for this request.
+          required: true
